@@ -1,5 +1,7 @@
 # SmartZoom-Gesture
 
+<img width="128" height="128" alt="SmartZoom-Gesture-128" src="https://github.com/user-attachments/assets/3d25122e-613a-41eb-bea1-896c8698543c" />
+
 Smart zoom for photos, videos and page sections in desktop Firefox and LibreWolf.
 
 Point at a video and double middle-click. The player grows to fit the window while the same video keeps playing. Repeat the gesture or press **Esc** to return.
