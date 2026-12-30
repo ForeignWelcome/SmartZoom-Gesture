@@ -1,4 +1,4 @@
-# TapFit
+# SmartZoom-Gesture
 
 Smart zoom for photos, videos and page sections in desktop Firefox and LibreWolf.
 
@@ -15,7 +15,7 @@ On a touchpad that maps a three-finger tap to a middle click, tap twice with thr
 | Ctrl, Shift, Alt or Meta held during a middle-click | Pass the gesture through to the browser or site |
 | Ctrl + left-click | Open a link in a new tab on Linux and Windows |
 
-TapFit suppresses middle-button autoscroll during ordinary taps on page content. **Ctrl + middle-click** can bring back autoscroll if your browser and the page allow it. The extension never changes browser preferences.
+SmartZoom-Gesture suppresses middle-button autoscroll during ordinary taps on page content. **Ctrl + middle-click** can bring back autoscroll if your browser and the page allow it. The extension never changes browser preferences.
 
 Open the toolbar menu to adjust timing (400 ms by default), padding and animation. Link blocking is on by default for both touchpads and physical mice. Turn it off to restore ordinary middle-click link navigation. The first tap on a link may then open a tab before zoom begins.
 
@@ -30,7 +30,7 @@ Open the toolbar menu to adjust timing (400 ms by default), padding and animatio
 
 The script runs on ordinary HTTP and HTTPS pages and their matching frames. Each frame zooms within its own boundaries. Browser pages, protected sites, native video controls and some custom players may intercept gestures. Already large elements may have no room to grow. Zoom is capped at 6×.
 
-TapFit stores preferences locally. It sends no data, makes no network requests and has no background process. See [Privacy](PRIVACY.md).
+SmartZoom-Gesture stores preferences locally. It sends no data, makes no network requests and has no background process. See [Privacy](PRIVACY.md).
 
 ## Development
 
