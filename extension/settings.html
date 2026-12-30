@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>TapFit settings</title>
+<style>
+:root{color-scheme:light dark;--green:light-dark(#14635a,#83ebcb);accent-color:var(--green)}
+body{margin:0;width:290px;padding:18px;font:14px/1.4 system-ui;background:light-dark(#f8fbfa,#172322);color:light-dark(#172925,#ecfaf6)}
+header,label,section{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{font-size:19px;font-weight:700;justify-content:flex-start}
+label{margin:13px 0 3px;font-weight:550}
+small,p{font-size:12px;opacity:.8}input{width:17px;height:17px}
+select{font:inherit;border:1px solid #82999388;border-radius:6px;padding:4px}
+hr{border:0;border-top:1px solid #85998d55;margin:15px 0}
+p{margin:4px 0 0}#status{color:var(--green);font-size:12px;margin-left:auto}
+</style>
+<header><img src="fit.svg" width="28" alt="">TapFit<span id="status" role="status"></span></header>
+<label>Enable zoom<input id="enabled" type="checkbox"></label>
+<label>Block middle-click on links<input id="block" type="checkbox"></label>
+<small>Prevents new tabs from both three-finger taps and the mouse wheel button. Ctrl + left-click still works.</small>
+<hr>
+<label>Double-tap interval<select id="delay"><option value="300">300 ms</option><option value="400">400 ms</option><option value="550">550 ms</option><option value="700">700 ms</option></select></label>
+<label>Space around target<select id="gap"><option value="0">None</option><option value="8">8 px</option><option value="16">16 px</option><option value="32">32 px</option></select></label>
+<label>Smooth animation<input id="smooth" type="checkbox"></label>
+<hr>
+<p>Tap twice with three fingers to zoom. Repeat or press Esc to return.</p>
+<script src="settings.js"></script></html>
