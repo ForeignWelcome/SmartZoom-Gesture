@@ -12,10 +12,11 @@ On a touchpad that maps a three-finger tap to a middle click, tap twice with thr
 | --- | --- |
 | Double middle-click | Zoom or restore |
 | Esc | Restore |
-| Ctrl, Shift, Alt or Meta held during a middle-click | Pass the gesture through to the browser or site |
+| Single middle-click | Block paste and autoscroll. Link opening is blocked by default. |
+| Ctrl + middle-click | Pass the gesture through to the browser or site |
 | Ctrl + left-click | Open a link in a new tab on Linux and Windows |
 
-SmartZoom-Gesture suppresses middle-button autoscroll during ordinary taps on page content. **Ctrl + middle-click** can bring back autoscroll if your browser and the page allow it. The extension never changes browser preferences.
+Hold Ctrl through the entire tap for native middle-click behavior. Firefox decides what happens based on the target and browser preferences. In a text box it may paste the selection as a quotation. Use Ctrl + V for ordinary clipboard paste. The extension never reads your clipboard or changes browser preferences.
 
 Open the toolbar menu to adjust timing (400 ms by default), padding and animation. Link blocking is on by default for both touchpads and physical mice. Turn it off to restore ordinary middle-click link navigation. The first tap on a link may then open a tab before zoom begins.
 
